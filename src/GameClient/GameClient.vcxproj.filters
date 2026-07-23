@@ -1,0 +1,879 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Source Files\Utility">
+      <UniqueIdentifier>{1683be92-bfa5-41bd-a7b0-f8fdbe3b36b6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Network">
+      <UniqueIdentifier>{5e103f64-8bef-4bae-b540-6d254952e4bd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs">
+      <UniqueIdentifier>{74ff6777-2914-4ef6-8a38-64220a17e755}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Legacy">
+      <UniqueIdentifier>{4bda6d2f-1fc8-467a-956f-cd11e4ca71f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Memory">
+      <UniqueIdentifier>{459d0890-cb23-440a-8462-e164a2c12537}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI">
+      <UniqueIdentifier>{c848d761-9720-4667-8bb1-491fd9735889}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OSHGui">
+      <UniqueIdentifier>{73d1bb2a-b426-4186-bff1-31f7a1484a7f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OSHGui\Direct3D">
+      <UniqueIdentifier>{fe467e5b-906a-4268-b1e6-fadebd438b2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OSHGui\Input">
+      <UniqueIdentifier>{1fc9079b-53f1-450b-89cd-8bfd1be356f9}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\GrantName">
+      <UniqueIdentifier>{03641edd-edc2-4ada-b5e4-4d4dc6dced21}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\MainMenu">
+      <UniqueIdentifier>{5654062c-6332-4a22-9ee0-4d634ad13a28}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\TitleManager">
+      <UniqueIdentifier>{1282a3c5-283a-43d4-8b93-8a66959c99f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\UniqueHistory">
+      <UniqueIdentifier>{0e3a89cd-4b9b-4b22-9787-1305e94657fc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\DynamicRanking">
+      <UniqueIdentifier>{4603fd6a-23bb-48f6-b407-3e13a457e966}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\FortressRank">
+      <UniqueIdentifier>{42ce1f4c-ea0e-4c02-81ec-0b985412a3e7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\UniqueDmg">
+      <UniqueIdentifier>{8f2d3fd6-23e6-4a89-b8f5-05f958b9319f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\StaticMenu">
+      <UniqueIdentifier>{d653faa8-2add-4537-a755-7f60ff8a95f2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Pin">
+      <UniqueIdentifier>{745332cb-6cae-47d8-aaf3-d795baceb7e8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\ExitGame">
+      <UniqueIdentifier>{9f67288f-5adc-4004-b63d-fb23cee85d56}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Pin\PinChange">
+      <UniqueIdentifier>{12a4e0cc-278f-4360-95a0-288fd9d43d92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Pin\PinCreate">
+      <UniqueIdentifier>{cf753d0b-ec29-4bc7-b57f-171bf009115a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Pin\PinEntry">
+      <UniqueIdentifier>{9a71a337-1afb-4988-8c06-f88eb51df2f1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Pin\PinWideMsg">
+      <UniqueIdentifier>{ded5b317-f956-44bb-a945-d63c45c6f3d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Protection">
+      <UniqueIdentifier>{aad0a7ea-2034-4c57-8003-3463825f6e41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Misc">
+      <UniqueIdentifier>{e3ede31c-0556-4661-b433-dcc0fe9d974c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\PackFile">
+      <UniqueIdentifier>{194d4dc1-3714-4c90-94ff-f7fe9fd9f84f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev">
+      <UniqueIdentifier>{c23af619-8c5f-45b4-8795-4b9b4f3d2dce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\New">
+      <UniqueIdentifier>{48331880-1094-4cba-99e3-e7fb760211c5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OldSTL">
+      <UniqueIdentifier>{5ff802ce-21f2-4df8-8ce2-25ed3d1b6182}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Discord">
+      <UniqueIdentifier>{a638b03c-6935-496d-a90f-4b1559d7615c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\CharIcons">
+      <UniqueIdentifier>{dde3f25e-2adc-4c94-8f5d-946f24a4714d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev\CustomScrolls">
+      <UniqueIdentifier>{f54822ba-94db-43ab-ae81-0156b0562418}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\ItemChest">
+      <UniqueIdentifier>{eee5f575-ab9c-4f47-9918-10d57b837906}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\FortressCustoms">
+      <UniqueIdentifier>{bcc6d554-d3d2-484a-8485-f1f3414ef9e0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OldLoginScreen">
+      <UniqueIdentifier>{8f760bf7-7b7b-4c9c-ba05-e7748155eca3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OldExpBar">
+      <UniqueIdentifier>{d169cd4b-0ed4-43db-b6dc-4efa9f24902a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\OldMainPopup">
+      <UniqueIdentifier>{ce6a3a43-a739-4fcd-8342-7a8305f8e1b3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDevNew">
+      <UniqueIdentifier>{55fc888a-3f0f-4c65-a0fd-c71bf8c39a2b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\CharSelection">
+      <UniqueIdentifier>{f8ce2131-4000-48e5-aee9-658afb528263}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\_InDevNew">
+      <UniqueIdentifier>{9866529f-27ac-4f39-83ac-46b21d3ab7f6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\EventScheduleForm">
+      <UniqueIdentifier>{bf195d26-5508-406b-a53a-98ae3b98c7e6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Stall">
+      <UniqueIdentifier>{b56a71f5-249c-4761-89fe-53f76df90a98}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\NewInterface">
+      <UniqueIdentifier>{790251b1-02ea-48ff-8127-793cefc4654f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Party">
+      <UniqueIdentifier>{0831e734-4dea-4429-acde-651276ede209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\MsgBoxWithInput">
+      <UniqueIdentifier>{ec943648-8136-4246-a585-340853bbd66d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\SecondaryPass">
+      <UniqueIdentifier>{9cca7d0f-e287-4241-9cfc-68cc06ea3a27}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Sound">
+      <UniqueIdentifier>{09915d5e-a8f3-4d8b-820c-91c69629af8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\EngineCustoms">
+      <UniqueIdentifier>{c2a475b0-b116-4694-8692-94e480505d9c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GUI\Timer">
+      <UniqueIdentifier>{56d4bad3-f5df-4ab5-89dd-f4e0298f048a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="_Crazy">
+      <UniqueIdentifier>{e8b63487-3162-443a-8d82-b7bf140e4daf}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MemoryUtility.h">
+      <Filter>Source Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="RemodelUtility.h">
+      <Filter>Source Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="Library.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgStreamBuffer.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="MemPool.h">
+      <Filter>Source Files\Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="MemPoolMgr.h">
+      <Filter>Source Files\Memory</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgHandlerMgr.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="TextCustoms.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="wstring05.h">
+      <Filter>Source Files\Legacy</Filter>
+    </ClInclude>
+    <ClInclude Include="NetCustoms.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="DummyForm.h">
+      <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="FormMgr.h">
+      <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="GrantNameInputForm.h">
+      <Filter>Source Files\GUI\GrantName</Filter>
+    </ClInclude>
+    <ClInclude Include="FormResMgr.h">
+      <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="MainMenuForm.h">
+      <Filter>Source Files\GUI\MainMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="TitleManagerForm.h">
+      <Filter>Source Files\GUI\TitleManager</Filter>
+    </ClInclude>
+    <ClInclude Include="UniqueHistoryForm.h">
+      <Filter>Source Files\GUI\UniqueHistory</Filter>
+    </ClInclude>
+    <ClInclude Include="DynamicRankingForm.h">
+      <Filter>Source Files\GUI\DynamicRanking</Filter>
+    </ClInclude>
+    <ClInclude Include="FortressGuildRankForm.h">
+      <Filter>Source Files\GUI\FortressRank</Filter>
+    </ClInclude>
+    <ClInclude Include="FortressPlayerRankForm.h">
+      <Filter>Source Files\GUI\FortressRank</Filter>
+    </ClInclude>
+    <ClInclude Include="UniqueDmgForm.h">
+      <Filter>Source Files\GUI\UniqueDmg</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticMenuForm.h">
+      <Filter>Source Files\GUI\StaticMenu</Filter>
+    </ClInclude>
+    <ClInclude Include="PinEntryForm.h">
+      <Filter>Source Files\GUI\Pin\PinEntry</Filter>
+    </ClInclude>
+    <ClInclude Include="PinChangeForm.h">
+      <Filter>Source Files\GUI\Pin\PinChange</Filter>
+    </ClInclude>
+    <ClInclude Include="PinCreateForm.h">
+      <Filter>Source Files\GUI\Pin\PinCreate</Filter>
+    </ClInclude>
+    <ClInclude Include="ExitGameQuestionForm.h">
+      <Filter>Source Files\GUI\ExitGame</Filter>
+    </ClInclude>
+    <ClInclude Include="PinWideMsgForm.h">
+      <Filter>Source Files\GUI\Pin\PinWideMsg</Filter>
+    </ClInclude>
+    <ClInclude Include="PinHelper.h">
+      <Filter>Source Files\GUI\Pin</Filter>
+    </ClInclude>
+    <ClInclude Include="IFSystemMessage.h">
+      <Filter>Source Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="PackFileMgr.h">
+      <Filter>Source Files\PackFile</Filter>
+    </ClInclude>
+    <ClInclude Include="IRMManager.h">
+      <Filter>Source Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="GInterface.h">
+      <Filter>Source Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="IFNotify.h">
+      <Filter>Source Files\Misc</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticPatches.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="GraphicsMgr.h">
+      <Filter>Source Files\GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="ProtectionMgr.h">
+      <Filter>Source Files\Protection</Filter>
+    </ClInclude>
+    <ClInclude Include="InDev.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="ChatItemLink.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFSlotWithHelp.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFWholeChat.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFEdit.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceEdit.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="InterfaceBuilder.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="Controler.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFChatViewer.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFTextBox.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFChatWndCtrl.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="SOItem.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFInventory.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFMainPopup.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFEquipment.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="n_string.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="TextStringManager.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="IFStatic.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="RefDataManager.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="HidePlayerInfo.h">
+      <Filter>Source Files\New</Filter>
+    </ClInclude>
+    <ClInclude Include="o_wstring.h">
+      <Filter>Source Files\OldSTL</Filter>
+    </ClInclude>
+    <ClInclude Include="DiscordManager.h">
+      <Filter>Source Files\Discord</Filter>
+    </ClInclude>
+    <ClInclude Include="BasicPlayerInfo.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomCharIcons.h">
+      <Filter>Source Files\CharIcons</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomScrolls.h">
+      <Filter>Source Files\InDev\CustomScrolls</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemChestForm.h">
+      <Filter>Source Files\GUI\ItemChest</Filter>
+    </ClInclude>
+    <ClInclude Include="FortressCustoms.h">
+      <Filter>Source Files\Customs\FortressCustoms</Filter>
+    </ClInclude>
+    <ClInclude Include="OldLoginScreen.h">
+      <Filter>Source Files\OldLoginScreen</Filter>
+    </ClInclude>
+    <ClInclude Include="OldMainPopup.h">
+      <Filter>Source Files\OldMainPopup</Filter>
+    </ClInclude>
+    <ClInclude Include="OldExpBar.h">
+      <Filter>Source Files\OldExpBar</Filter>
+    </ClInclude>
+    <ClInclude Include="RegistryManager.h">
+      <Filter>Source Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="HwidManager.h">
+      <Filter>Source Files\Protection</Filter>
+    </ClInclude>
+    <ClInclude Include="MD5.h">
+      <Filter>Source Files\Protection</Filter>
+    </ClInclude>
+    <ClInclude Include="InDevNew.h">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="LibThreadWorker.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="GFXMainFrame.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ProtectionHelper.h">
+      <Filter>Source Files\Protection</Filter>
+    </ClInclude>
+    <ClInclude Include="ProcUtility.h">
+      <Filter>Source Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="GfxCustoms.h">
+      <Filter>Source Files\Utility</Filter>
+    </ClInclude>
+    <ClInclude Include="CharSelectionMod.h">
+      <Filter>Source Files\GUI\CharSelection</Filter>
+    </ClInclude>
+    <ClInclude Include="ICPlayer.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="UiCommon.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="MapHider.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="UniqueMobTarget.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjMgr.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="MyNetProcessIn.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="GlobalDataManager.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="N_InDev.h">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="EventScheduleForm.h">
+      <Filter>Source Files\GUI\EventScheduleForm</Filter>
+    </ClInclude>
+    <ClInclude Include="AfkBubblesMgr.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="NetDef.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="NChatItemLink.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="IFHelperBubbleWindow.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="multibyte.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="TextHelper.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="CrashStuff.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ServerListCustoms.h">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemInfoBubbleCustoms.h">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClInclude>
+    <ClInclude Include="IFStall.h">
+      <Filter>Source Files\Stall</Filter>
+    </ClInclude>
+    <ClInclude Include="IFMessageBox.h">
+      <Filter>Source Files\NewInterface</Filter>
+    </ClInclude>
+    <ClInclude Include="PartyCustoms.h">
+      <Filter>Source Files\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="PartyRegDataMgr.h">
+      <Filter>Source Files\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgBoxWithConfirmation.h">
+      <Filter>Source Files\GUI\MsgBoxWithInput</Filter>
+    </ClInclude>
+    <ClInclude Include="SoundMgr.h">
+      <Filter>Source Files\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="GEffSoundBody.h">
+      <Filter>Source Files\Sound</Filter>
+    </ClInclude>
+    <ClInclude Include="EngineCustoms.h">
+      <Filter>Source Files\EngineCustoms</Filter>
+    </ClInclude>
+    <ClInclude Include="SWorld.h">
+      <Filter>Source Files\EngineCustoms</Filter>
+    </ClInclude>
+    <ClInclude Include="TimerWndSmall.h">
+      <Filter>Source Files\GUI\Timer</Filter>
+    </ClInclude>
+    <ClInclude Include="TeleportConfirmMsgBox.h">
+      <Filter>Source Files\GUI\MsgBoxWithInput</Filter>
+    </ClInclude>
+    <ClInclude Include="InDevelopment.h">
+      <Filter>_Crazy</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MemoryUtility.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="RemodelUtility.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="Library.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MemPool.cpp">
+      <Filter>Source Files\Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="MemPoolMgr.cpp">
+      <Filter>Source Files\Memory</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgHandlerMgr.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="TextCustoms.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgStreamBuffer.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="NetCustoms.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Drawing\Direct3D9\Direct3D9GeometryBuffer.cpp">
+      <Filter>Source Files\OSHGui\Direct3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Drawing\Direct3D9\Direct3D9Renderer.cpp">
+      <Filter>Source Files\OSHGui\Direct3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Drawing\Direct3D9\Direct3D9Texture.cpp">
+      <Filter>Source Files\OSHGui\Direct3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Drawing\Direct3D9\Direct3D9TextureTarget.cpp">
+      <Filter>Source Files\OSHGui\Direct3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Drawing\Direct3D9\Direct3D9ViewportTarget.cpp">
+      <Filter>Source Files\OSHGui\Direct3D</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\OSHGui\Input\WindowsMessage.cpp">
+      <Filter>Source Files\OSHGui\Input</Filter>
+    </ClCompile>
+    <ClCompile Include="DummyForm.cpp">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="FormMgr.cpp">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="GrantNameInputForm.cpp">
+      <Filter>Source Files\GUI\GrantName</Filter>
+    </ClCompile>
+    <ClCompile Include="FormResMgr.cpp">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="MainMenuForm.cpp">
+      <Filter>Source Files\GUI\MainMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="TitleManagerForm.cpp">
+      <Filter>Source Files\GUI\TitleManager</Filter>
+    </ClCompile>
+    <ClCompile Include="UniqueHistoryForm.cpp">
+      <Filter>Source Files\GUI\UniqueHistory</Filter>
+    </ClCompile>
+    <ClCompile Include="DynamicRankingForm.cpp">
+      <Filter>Source Files\GUI\DynamicRanking</Filter>
+    </ClCompile>
+    <ClCompile Include="FortressGuildRankForm.cpp">
+      <Filter>Source Files\GUI\FortressRank</Filter>
+    </ClCompile>
+    <ClCompile Include="FortressPlayerRankForm.cpp">
+      <Filter>Source Files\GUI\FortressRank</Filter>
+    </ClCompile>
+    <ClCompile Include="UniqueDmgForm.cpp">
+      <Filter>Source Files\GUI\UniqueDmg</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticMenuForm.cpp">
+      <Filter>Source Files\GUI\StaticMenu</Filter>
+    </ClCompile>
+    <ClCompile Include="PinEntryForm.cpp">
+      <Filter>Source Files\GUI\Pin\PinEntry</Filter>
+    </ClCompile>
+    <ClCompile Include="PinChangeForm.cpp">
+      <Filter>Source Files\GUI\Pin\PinChange</Filter>
+    </ClCompile>
+    <ClCompile Include="PinCreateForm.cpp">
+      <Filter>Source Files\GUI\Pin\PinCreate</Filter>
+    </ClCompile>
+    <ClCompile Include="ExitGameQuestionForm.cpp">
+      <Filter>Source Files\GUI\ExitGame</Filter>
+    </ClCompile>
+    <ClCompile Include="PinWideMsgForm.cpp">
+      <Filter>Source Files\GUI\Pin\PinWideMsg</Filter>
+    </ClCompile>
+    <ClCompile Include="PinHelper.cpp">
+      <Filter>Source Files\GUI\Pin</Filter>
+    </ClCompile>
+    <ClCompile Include="PackFileMgr.cpp">
+      <Filter>Source Files\PackFile</Filter>
+    </ClCompile>
+    <ClCompile Include="IRMManager.cpp">
+      <Filter>Source Files\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="GInterface.cpp">
+      <Filter>Source Files\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="IFSystemMessage.cpp">
+      <Filter>Source Files\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="IFNotify.cpp">
+      <Filter>Source Files\Misc</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticPatches.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="GraphicsMgr.cpp">
+      <Filter>Source Files\GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="ProtectionMgr.cpp">
+      <Filter>Source Files\Protection</Filter>
+    </ClCompile>
+    <ClCompile Include="InDev.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="ChatItemLink.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFSlotWithHelp.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFWholeChat.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFEdit.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceEdit.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="Controler.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFChatViewer.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFChatWndCtrl.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="SOItem.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFInventory.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFTextBox.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFMainPopup.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFEquipment.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="InterfaceBuilder.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="n_string.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TextStringManager.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="IFStatic.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="RefDataManager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="HidePlayerInfo.cpp">
+      <Filter>Source Files\New</Filter>
+    </ClCompile>
+    <ClCompile Include="o_wstring.cpp">
+      <Filter>Source Files\OldSTL</Filter>
+    </ClCompile>
+    <ClCompile Include="DiscordManager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\achievement_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\activity_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\application_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\core.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\image_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\lobby_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\network_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\overlay_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\relationship_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\storage_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\store_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\types.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\user_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="..\..\misc\discord\voice_manager.cpp">
+      <Filter>Source Files\Discord</Filter>
+    </ClCompile>
+    <ClCompile Include="BasicPlayerInfo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomCharIcons.cpp">
+      <Filter>Source Files\CharIcons</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomScrolls.cpp">
+      <Filter>Source Files\InDev\CustomScrolls</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemChestForm.cpp">
+      <Filter>Source Files\GUI\ItemChest</Filter>
+    </ClCompile>
+    <ClCompile Include="FortressCustoms.cpp">
+      <Filter>Source Files\Customs\FortressCustoms</Filter>
+    </ClCompile>
+    <ClCompile Include="OldLoginScreen.cpp">
+      <Filter>Source Files\OldLoginScreen</Filter>
+    </ClCompile>
+    <ClCompile Include="OldMainPopup.cpp">
+      <Filter>Source Files\OldMainPopup</Filter>
+    </ClCompile>
+    <ClCompile Include="OldExpBar.cpp">
+      <Filter>Source Files\OldExpBar</Filter>
+    </ClCompile>
+    <ClCompile Include="RegistryManager.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="HwidManager.cpp">
+      <Filter>Source Files\Protection</Filter>
+    </ClCompile>
+    <ClCompile Include="MD5.cpp">
+      <Filter>Source Files\Protection</Filter>
+    </ClCompile>
+    <ClCompile Include="InDevNew.cpp">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="LibThreadWorker.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="GFXMainFrame.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ProtectionHelper.cpp">
+      <Filter>Source Files\Protection</Filter>
+    </ClCompile>
+    <ClCompile Include="ProcUtility.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="GfxCustoms.cpp">
+      <Filter>Source Files\Utility</Filter>
+    </ClCompile>
+    <ClCompile Include="CharSelectionMod.cpp">
+      <Filter>Source Files\GUI\CharSelection</Filter>
+    </ClCompile>
+    <ClCompile Include="ICPlayer.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="UiCommon.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="MapHider.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="UniqueMobTarget.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjMgr.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="MyNetProcessIn.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="GlobalDataManager.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="N_InDev.cpp">
+      <Filter>Source Files\_InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="EventScheduleForm.cpp">
+      <Filter>Source Files\GUI\EventScheduleForm</Filter>
+    </ClCompile>
+    <ClCompile Include="AfkBubblesMgr.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="NChatItemLink.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="IFHelperBubbleWindow.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="multibyte.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="TextHelper.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="CrashStuff.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ServerListCustoms.cpp">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemInfoBubbleCustoms.cpp">
+      <Filter>Source Files\InDevNew</Filter>
+    </ClCompile>
+    <ClCompile Include="IFStall.cpp">
+      <Filter>Source Files\Stall</Filter>
+    </ClCompile>
+    <ClCompile Include="IFMessageBox.cpp">
+      <Filter>Source Files\NewInterface</Filter>
+    </ClCompile>
+    <ClCompile Include="PartyCustoms.cpp">
+      <Filter>Source Files\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="PartyRegDataMgr.cpp">
+      <Filter>Source Files\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgBoxWithConfirmation.cpp">
+      <Filter>Source Files\GUI\MsgBoxWithInput</Filter>
+    </ClCompile>
+    <ClCompile Include="SoundMgr.cpp">
+      <Filter>Source Files\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="GEffSoundBody.cpp">
+      <Filter>Source Files\Sound</Filter>
+    </ClCompile>
+    <ClCompile Include="EngineCustoms.cpp">
+      <Filter>Source Files\EngineCustoms</Filter>
+    </ClCompile>
+    <ClCompile Include="SWorld.cpp">
+      <Filter>Source Files\EngineCustoms</Filter>
+    </ClCompile>
+    <ClCompile Include="TimerWndSmall.cpp">
+      <Filter>Source Files\GUI\Timer</Filter>
+    </ClCompile>
+    <ClCompile Include="TeleportConfirmMsgBox.cpp">
+      <Filter>Source Files\GUI\MsgBoxWithInput</Filter>
+    </ClCompile>
+    <ClCompile Include="InDevelopment.cpp">
+      <Filter>_Crazy</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

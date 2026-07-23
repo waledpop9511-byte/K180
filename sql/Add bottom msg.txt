@@ -1,0 +1,6 @@
+SELECT GETDATE()
+DECLARE @Time DATETIME
+SET @Time = GETDATE()
+
+INSERT INTO _AutoBottomMsg(Text, DurationSec, StartTime, IsBroadcasted) 
+	VALUES('Squirrel love in %d %s', 120, @Time, 0)

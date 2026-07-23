@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>16.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{2af7b56d-7417-4dd1-81d6-95afe3fcacfb}</ProjectGuid>
+    <RootNamespace>GameServer</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v80</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v80</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <LinkIncremental>true</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;_DEBUG;GAMESERVER_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>WIN32;NDEBUG;GAMESERVER_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <ExceptionHandling>Async</ExceptionHandling>
+      <InlineFunctionExpansion>Default</InlineFunctionExpansion>
+      <AssemblerOutput>NoListing</AssemblerOutput>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;GAMESERVER_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;GAMESERVER_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <EnableCOMDATFolding>true</EnableCOMDATFolding>
+      <OptimizeReferences>true</OptimizeReferences>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="AiMgr.h" />
+    <ClInclude Include="AlchemyMisc.h" />
+    <ClInclude Include="AsyncJobMgr.h" />
+    <ClInclude Include="AutoCharActionManager.h" />
+    <ClInclude Include="AutoPotManager.h" />
+    <ClInclude Include="AutoRegionActionManager.h" />
+    <ClInclude Include="ConfigMgr.h" />
+    <ClInclude Include="ConsignmentCaravanMgr.h" />
+    <ClInclude Include="CustomScrollManager.h" />
+    <ClInclude Include="CustomTimedJobManager.h" />
+    <ClInclude Include="DamageMeter.h" />
+    <ClInclude Include="DbMgr.h" />
+    <ClInclude Include="DBRecord.h" />
+    <ClInclude Include="DbTriggerActions.h" />
+    <ClInclude Include="DebugHelper.h" />
+    <ClInclude Include="Enchant.h" />
+    <ClInclude Include="Enchant_Reinforce.h" />
+    <ClInclude Include="EventCustoms.h" />
+    <ClInclude Include="FilterContentDBSet.h" />
+    <ClInclude Include="FleaMarket.h" />
+    <ClInclude Include="framework.h" />
+    <ClInclude Include="Game.h" />
+    <ClInclude Include="GameAI.h" />
+    <ClInclude Include="GameWorld.h" />
+    <ClInclude Include="GameWorldCustoms.h" />
+    <ClInclude Include="GameWorldLayer.h" />
+    <ClInclude Include="GameWorldManager.h" />
+    <ClInclude Include="GItem.h" />
+    <ClInclude Include="GObjChar.h" />
+    <ClInclude Include="GObjMisc.h" />
+    <ClInclude Include="GObjPC_COSManager.h" />
+    <ClInclude Include="GObjPC.h" />
+    <ClInclude Include="GStorage.h" />
+    <ClInclude Include="Guild.h" />
+    <ClInclude Include="GuildManager.h" />
+    <ClInclude Include="GuildMember.h" />
+    <ClInclude Include="IGObj.h" />
+    <ClInclude Include="InDev.h" />
+    <ClInclude Include="InDevelopment.h" />
+    <ClInclude Include="InstanceDataManager.h" />
+    <ClInclude Include="InstanceGuild.h" />
+    <ClInclude Include="InstanceGuildMember.h" />
+    <ClInclude Include="InstanceItem.h" />
+    <ClInclude Include="InstanceTrainingCamp.h" />
+    <ClInclude Include="InstanceTrainingCampMember.h" />
+    <ClInclude Include="InventorySorter.h" />
+    <ClInclude Include="ItemCustoms.h" />
+    <ClInclude Include="KillCounter.h" />
+    <ClInclude Include="Library.h" />
+    <ClInclude Include="LogCustoms.h" />
+    <ClInclude Include="MainProcess.h" />
+    <ClInclude Include="MiscDBSet.h" />
+    <ClInclude Include="MobCustoms.h" />
+    <ClInclude Include="MobManager.h" />
+    <ClInclude Include="MobMgr.h" />
+    <ClInclude Include="MovementCustoms.h" />
+    <ClInclude Include="MsgStreamBuffer.h" />
+    <ClInclude Include="MyDropMgr.h" />
+    <ClInclude Include="MyFlagWorldMgr.h" />
+    <ClInclude Include="MyJobMgr.h" />
+    <ClInclude Include="MyParamMgr.h" />
+    <ClInclude Include="MyPetMgr.h" />
+    <ClInclude Include="MyRegionMgr.h" />
+    <ClInclude Include="MySkillMgr.h" />
+    <ClInclude Include="MyThreadControl.h" />
+    <ClInclude Include="NetCmdMgr.h" />
+    <ClInclude Include="NetHelper.h" />
+    <ClInclude Include="NetMsgBuilder.h" />
+    <ClInclude Include="NewNet.h" />
+    <ClInclude Include="NinjaMgr.h" />
+    <ClInclude Include="NpcCustoms.h" />
+    <ClInclude Include="ObjMgr.h" />
+    <ClInclude Include="MiscCustoms.h" />
+    <ClInclude Include="OldTrijobMgr.h" />
+    <ClInclude Include="OverlapJobMgr.h" />
+    <ClInclude Include="GPackageItem.h" />
+    <ClInclude Include="Param.h" />
+    <ClInclude Include="Party.h" />
+    <ClInclude Include="PartyManager.h" />
+    <ClInclude Include="PaymentDeviceCustoms.h" />
+    <ClInclude Include="pch.h" />
+    <ClInclude Include="PcInstanceState.h" />
+    <ClInclude Include="QuestMgr.h" />
+    <ClInclude Include="RefDataDef.h" />
+    <ClInclude Include="RefDataManager.h" />
+    <ClInclude Include="ParamCustoms.h" />
+    <ClInclude Include="RefObjBaseData.h" />
+    <ClInclude Include="RefObjCommon.h" />
+    <ClInclude Include="RefObjItem.h" />
+    <ClInclude Include="RefObjPC.h" />
+    <ClInclude Include="Region.h" />
+    <ClInclude Include="RegionAttackRestrictionsMgr.h" />
+    <ClInclude Include="RegionManagerBody.h" />
+    <ClInclude Include="RegionRestrictionDBSet.h" />
+    <ClInclude Include="RegionRestrictionMgr.h" />
+    <ClInclude Include="RTNavCellQuad.h" />
+    <ClInclude Include="SettingsDBSet.h" />
+    <ClInclude Include="ShardDBSet.h" />
+    <ClInclude Include="ShardNetManager.h" />
+    <ClInclude Include="Skill.h" />
+    <ClInclude Include="SkillCustoms.h" />
+    <ClInclude Include="SkillManager.h" />
+    <ClInclude Include="StallNetworkMgr.h" />
+    <ClInclude Include="StaticPatches.h" />
+    <ClInclude Include="STypeID.h" />
+    <ClInclude Include="TJ_PenaltyKeeper.h" />
+    <ClInclude Include="TrainingCamp.h" />
+    <ClInclude Include="TrainingCampManager.h" />
+    <ClInclude Include="TrainingCampMember.h" />
+    <ClInclude Include="TrijobCustoms.h" />
+    <ClInclude Include="UniqueTarget.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="AiMgr.cpp" />
+    <ClCompile Include="AlchemyMisc.cpp" />
+    <ClCompile Include="AsyncJobMgr.cpp" />
+    <ClCompile Include="AutoCharActionManager.cpp" />
+    <ClCompile Include="AutoPotManager.cpp" />
+    <ClCompile Include="AutoRegionActionManager.cpp" />
+    <ClCompile Include="ConfigMgr.cpp" />
+    <ClCompile Include="ConsignmentCaravanMgr.cpp" />
+    <ClCompile Include="CustomScrollManager.cpp" />
+    <ClCompile Include="CustomTimedJobManager.cpp" />
+    <ClCompile Include="DamageMeter.cpp" />
+    <ClCompile Include="DbMgr.cpp" />
+    <ClCompile Include="DBRecord.cpp" />
+    <ClCompile Include="DbTriggerActions.cpp" />
+    <ClCompile Include="DebugHelper.cpp" />
+    <ClCompile Include="dllmain.cpp" />
+    <ClCompile Include="Enchant.cpp" />
+    <ClCompile Include="Enchant_Reinforce.cpp" />
+    <ClCompile Include="EventCustoms.cpp" />
+    <ClCompile Include="FilterContentDBSet.cpp" />
+    <ClCompile Include="FleaMarket.cpp" />
+    <ClCompile Include="framework.cpp" />
+    <ClCompile Include="Game.cpp" />
+    <ClCompile Include="GameAI.cpp" />
+    <ClCompile Include="GameWorld.cpp" />
+    <ClCompile Include="GameWorldCustoms.cpp" />
+    <ClCompile Include="GameWorldLayer.cpp" />
+    <ClCompile Include="GameWorldManager.cpp" />
+    <ClCompile Include="GItem.cpp" />
+    <ClCompile Include="GObjChar.cpp" />
+    <ClCompile Include="GObjMisc.cpp" />
+    <ClCompile Include="GObjPC.cpp" />
+    <ClCompile Include="GObjPC_COSManager.cpp" />
+    <ClCompile Include="GStorage.cpp" />
+    <ClCompile Include="Guild.cpp" />
+    <ClCompile Include="GuildManager.cpp" />
+    <ClCompile Include="GuildMember.cpp" />
+    <ClCompile Include="IGObj.cpp" />
+    <ClCompile Include="InDev.cpp" />
+    <ClCompile Include="InDevelopment.cpp" />
+    <ClCompile Include="InstanceDataManager.cpp" />
+    <ClCompile Include="InstanceGuild.cpp" />
+    <ClCompile Include="InstanceGuildMember.cpp" />
+    <ClCompile Include="InstanceItem.cpp" />
+    <ClCompile Include="InstanceTrainingCamp.cpp" />
+    <ClCompile Include="InstanceTrainingCampMember.cpp" />
+    <ClCompile Include="InventorySorter.cpp" />
+    <ClCompile Include="ItemCustoms.cpp" />
+    <ClCompile Include="KillCounter.cpp" />
+    <ClCompile Include="Library.cpp" />
+    <ClCompile Include="LogCustoms.cpp" />
+    <ClCompile Include="MainProcess.cpp" />
+    <ClCompile Include="MiscCustoms.cpp" />
+    <ClCompile Include="MiscDBSet.cpp" />
+    <ClCompile Include="MobCustoms.cpp" />
+    <ClCompile Include="MobManager.cpp" />
+    <ClCompile Include="MobMgr.cpp" />
+    <ClCompile Include="MovementCustoms.cpp" />
+    <ClCompile Include="MsgStreamBuffer.cpp" />
+    <ClCompile Include="MyDropMgr.cpp" />
+    <ClCompile Include="MyFlagWorldMgr.cpp" />
+    <ClCompile Include="MyJobMgr.cpp" />
+    <ClCompile Include="MyParamMgr.cpp" />
+    <ClCompile Include="MyPetMgr.cpp" />
+    <ClCompile Include="MyRegionMgr.cpp" />
+    <ClCompile Include="MySkillMgr.cpp" />
+    <ClCompile Include="MyThreadControl.cpp" />
+    <ClCompile Include="NetCmdMgr.cpp" />
+    <ClCompile Include="NetHelper.cpp" />
+    <ClCompile Include="NetMsgBuilder.cpp" />
+    <ClCompile Include="NewNet.cpp" />
+    <ClCompile Include="NinjaMgr.cpp" />
+    <ClCompile Include="NpcCustoms.cpp" />
+    <ClCompile Include="ObjMgr.cpp" />
+    <ClCompile Include="OldTrijobMgr.cpp" />
+    <ClCompile Include="OverlapJobMgr.cpp" />
+    <ClCompile Include="GPackageItem.cpp" />
+    <ClCompile Include="Param.cpp" />
+    <ClCompile Include="Party.cpp" />
+    <ClCompile Include="PartyManager.cpp" />
+    <ClCompile Include="PaymentDeviceCustoms.cpp" />
+    <ClCompile Include="pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="PcInstanceState.cpp" />
+    <ClCompile Include="QuestMgr.cpp" />
+    <ClCompile Include="RefDataManager.cpp" />
+    <ClCompile Include="ParamCustoms.cpp" />
+    <ClCompile Include="RefDataRef.cpp" />
+    <ClCompile Include="RefObjBaseData.cpp" />
+    <ClCompile Include="RefObjCommon.cpp" />
+    <ClCompile Include="RefObjItem.cpp" />
+    <ClCompile Include="Region.cpp" />
+    <ClCompile Include="RegionAttackRestrictionsMgr.cpp" />
+    <ClCompile Include="RegionManagerBody.cpp" />
+    <ClCompile Include="RegionRestrictionDBSet.cpp" />
+    <ClCompile Include="RegionRestrictionMgr.cpp" />
+    <ClCompile Include="RTNavCellQuad.cpp" />
+    <ClCompile Include="SettingsDBSet.cpp" />
+    <ClCompile Include="ShardDBSet.cpp" />
+    <ClCompile Include="ShardNetManager.cpp" />
+    <ClCompile Include="Skill.cpp" />
+    <ClCompile Include="SkillCustoms.cpp" />
+    <ClCompile Include="SkillManager.cpp" />
+    <ClCompile Include="StallNetworkMgr.cpp" />
+    <ClCompile Include="StaticPatches.cpp" />
+    <ClCompile Include="STypeID.cpp" />
+    <ClCompile Include="TJ_PenaltyKeeper.cpp" />
+    <ClCompile Include="TrainingCamp.cpp" />
+    <ClCompile Include="TrainingCampManager.cpp" />
+    <ClCompile Include="TrainingCampMember.cpp" />
+    <ClCompile Include="TrijobCustoms.cpp" />
+    <ClCompile Include="UniqueTarget.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Redist\Phoenix\Academy.ini" />
+    <None Include="Redist\Phoenix\Alchemy.ini" />
+    <None Include="Redist\Phoenix\BattleArena.ini" />
+    <None Include="Redist\Phoenix\DbTriggerActions.ini" />
+    <None Include="Redist\Phoenix\Debug.ini" />
+    <None Include="Redist\Phoenix\FlagWorld.ini" />
+    <None Include="Redist\Phoenix\GameServer.ini" />
+    <None Include="Redist\Phoenix\Guild.ini" />
+    <None Include="Redist\Phoenix\Job.ini" />
+    <None Include="Redist\Phoenix\Misc.ini" />
+    <None Include="Redist\Phoenix\Monster.ini" />
+    <None Include="Redist\Phoenix\NPC.ini" />
+    <None Include="Redist\Phoenix\PK.ini" />
+    <None Include="Redist\Phoenix\RegionRestriction.ini" />
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Research\BackupData.txt" />
+    <Text Include="Research\NPC - Add available interactions.txt" />
+    <Text Include="Research\Stuff related to skill engagement.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SilkAddonLib\SilkAddonLib.vcxproj">
+      <Project>{b301be9b-a635-4927-8af2-47c1a480a35c}</Project>
+    </ProjectReference>
+    <ProjectReference Include="..\SilkCommonLib\SilkCommonLib.vcxproj">
+      <Project>{dbfd09cb-2d96-4aeb-a434-b44550aef85a}</Project>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

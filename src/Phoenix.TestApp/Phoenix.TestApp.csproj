@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Phoenix.Data\Phoenix.Data.csproj" />
+    <ProjectReference Include="..\Phoenix.Network.Client\Phoenix.Network.Client.csproj" />
+    <ProjectReference Include="..\Phoenix.Network\Phoenix.Network.csproj" />
+    <ProjectReference Include="..\Phoenix.Shared\Phoenix.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

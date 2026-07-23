@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net7.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="C:\Users\chern\.nuget\packages\nlog.config\4.7.15\contentFiles\any\any\NLog.config" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="NLog" Version="5.1.2" />
+    <PackageReference Include="NLog.Config" Version="4.7.15" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Phoenix.Data\Phoenix.Data.csproj" />
+    <ProjectReference Include="..\Phoenix.Network.Server\Phoenix.Network.Server.csproj" />
+    <ProjectReference Include="..\Phoenix.Network\Phoenix.Network.csproj" />
+    <ProjectReference Include="..\Phoenix.Persistence\Phoenix.Persistence.csproj" />
+    <ProjectReference Include="..\Phoenix.Shared\Phoenix.Shared.csproj" />
+  </ItemGroup>
+
+</Project>

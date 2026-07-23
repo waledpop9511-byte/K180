@@ -1,0 +1,21 @@
+VSRO sro_client offset for potions cooldown is
+0087A968 for europeans
+0087A96F for chinese
+
+;vsro
+
+;China
+.rdata:00B461B8 flt_B461B8      dd 1.1 
+;Europe
+.rdata:00B461AC flt_B461AC      dd 15.1
+;salad pill
+.rdata:00B461B4flt_B461B4       dd 20.1   
+`` 
+==================
+
+csror
+euro
+gs
+.rdata:00C10FA4 flt_C10FA4      dd 15.1 
+china
+.rdata:00C10FB0 flt_C10FB0      dd 1.1     

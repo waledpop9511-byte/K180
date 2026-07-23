@@ -1,0 +1,5 @@
+
+15.07.2022
+[Filter]
+- Phoenix.FilterApp.Managers.UserRestrictionManager needs improvements probably 
+	(take care of lock and other stuff)

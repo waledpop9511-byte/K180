@@ -1,0 +1,892 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Redistributable">
+      <UniqueIdentifier>{6ab9b0c1-062c-496b-a213-fdc650856069}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Config">
+      <UniqueIdentifier>{a62d1daf-cadc-43aa-8e48-6e1b03de5bab}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs">
+      <UniqueIdentifier>{54d0b0bc-b207-4726-9e4a-e68fe5487380}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Database">
+      <UniqueIdentifier>{5e0763bd-865a-45df-9ce5-a4ca9f26502e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\DebugHelp">
+      <UniqueIdentifier>{992611cf-3069-4a76-b8c6-946d963f71b7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Objects">
+      <UniqueIdentifier>{7407a8a8-fd23-428d-895e-cd24d79c504a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\RefData">
+      <UniqueIdentifier>{b63d07e7-ed1a-4921-a5e7-b00b2fdb9309}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Database\DBSets">
+      <UniqueIdentifier>{0203f7a0-97d3-4713-9f47-54952484e257}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Redistributable\Config">
+      <UniqueIdentifier>{18ed1bfc-47ea-420a-a7ad-761aefa2187d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Research">
+      <UniqueIdentifier>{cca91769-b96b-414d-8f63-4869a37f8d1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Network">
+      <UniqueIdentifier>{d0cab5ac-0234-41d5-bd88-c3a257dc6bd0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Guild">
+      <UniqueIdentifier>{0fb9c2e5-d0f3-4edf-8b7e-9ce2b0d89ccd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev">
+      <UniqueIdentifier>{f16480e3-4bb6-4265-b6af-aaf0a803dceb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Storage">
+      <UniqueIdentifier>{d8a693e9-a671-4ad5-989b-952b95e493ff}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\InstanceStates">
+      <UniqueIdentifier>{7408e73f-57b5-437a-ab46-a352861e6a77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\New">
+      <UniqueIdentifier>{79ed4a47-de96-453e-bc58-a667efce82d7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Logging">
+      <UniqueIdentifier>{8e4dea26-ade0-4cc5-bd29-e8a8df251782}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev\CustomScrolls">
+      <UniqueIdentifier>{3dc79163-6397-4008-ab23-1c879417938b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev\NewNet">
+      <UniqueIdentifier>{75f743b5-df75-4267-bf02-5648364d1892}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\TimedJobs">
+      <UniqueIdentifier>{7a14b857-78eb-4467-a27d-bc9e7456eeea}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\AutoCharActions">
+      <UniqueIdentifier>{e673c1c0-d5b0-44e1-9e3f-0cb2ba9bf620}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\NPC">
+      <UniqueIdentifier>{da8d4a60-bab7-4bc3-8407-85935b8a0552}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Movement">
+      <UniqueIdentifier>{22c97934-357c-4643-8cc9-ff9bdd6c4b81}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Overlap">
+      <UniqueIdentifier>{28096116-8ed5-4e99-86a4-f478842a9ca0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\InDev\ParamCustoms">
+      <UniqueIdentifier>{f8c427a0-5fe0-4bfc-8485-76fa10af03ce}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Trijob">
+      <UniqueIdentifier>{549da310-6ec5-4522-990e-08e579a57b8b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Alchemy">
+      <UniqueIdentifier>{c2593cfa-e799-4134-b78f-595ca0393377}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Skill">
+      <UniqueIdentifier>{ac87ef95-bcce-41d2-a9b4-bf9d51d9bb5f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\TimedJob">
+      <UniqueIdentifier>{fecd909d-8e1d-47a8-8123-18a4065cb3c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Party">
+      <UniqueIdentifier>{938d32ac-c611-4880-b854-1be0e9e574f8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Database\Jmx">
+      <UniqueIdentifier>{ca61c97a-d371-4a6c-a9e6-aefc7f9d2611}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\AI">
+      <UniqueIdentifier>{341ac389-a3c7-40a9-bd10-ea7bd867d708}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\GameWorld">
+      <UniqueIdentifier>{d9f022cb-3d91-4f53-b26c-5bd0015b73eb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Region">
+      <UniqueIdentifier>{b8d91a40-db8d-4e77-9d9c-39b5b78facc4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Monster">
+      <UniqueIdentifier>{89a122c3-f824-4f77-9e19-138033c7efb2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Skill">
+      <UniqueIdentifier>{01b01f3a-9d03-48c3-8950-a520e3180017}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customs\Item">
+      <UniqueIdentifier>{fa699d8d-e0d2-4c29-892e-36d25ad8cf36}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Region">
+      <UniqueIdentifier>{411261d6-94e1-4a3e-9be3-3fd8e499480e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\N_InDev">
+      <UniqueIdentifier>{12f95d7f-cc8d-4715-8ff5-cbd8b6d23f24}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\TrainingCamp">
+      <UniqueIdentifier>{942b35ba-6497-467b-bc68-60b0f0abfa70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\21.05.2025 - Crazy">
+      <UniqueIdentifier>{19e66b3a-d6f9-44fb-b923-93dd33be0fc2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\N_InDev\MobUnstuck">
+      <UniqueIdentifier>{36ccb9af-a681-42ae-be98-0f8667c7e52a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\StallNet">
+      <UniqueIdentifier>{65715d1b-f178-435e-a7b4-84eb03a02910}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\StallNet\FleaMarket">
+      <UniqueIdentifier>{a5574ab7-a2cd-4077-96a5-f84643a356ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customers">
+      <UniqueIdentifier>{5002239e-ef74-4fd9-a0dd-3abbcc9aa1bf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Customers\Ninja">
+      <UniqueIdentifier>{6e334c96-7a3c-4128-8bcc-12af22cc268e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\EventWorld">
+      <UniqueIdentifier>{bf0e34b9-7905-4c9e-a62c-d985b0314da2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Job">
+      <UniqueIdentifier>{dbbc1f53-ec57-4c35-bb56-f73ec475a8ae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Drop">
+      <UniqueIdentifier>{621c6fc5-9df8-410f-9a89-50d8d24031e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\Oct2025">
+      <UniqueIdentifier>{a9b095e1-7fa7-4529-b6e7-720af82be7e9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ObjMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Library.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="ConfigMgr.h">
+      <Filter>Source Files\Config</Filter>
+    </ClInclude>
+    <ClInclude Include="DbTriggerActions.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="StaticPatches.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="MiscDBSet.h">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClInclude>
+    <ClInclude Include="SettingsDBSet.h">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClInclude>
+    <ClInclude Include="DbMgr.h">
+      <Filter>Source Files\Database</Filter>
+    </ClInclude>
+    <ClInclude Include="DebugHelper.h">
+      <Filter>Source Files\DebugHelp</Filter>
+    </ClInclude>
+    <ClInclude Include="GObjChar.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="GObjPC.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="IGObj.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Param.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="RefObjPC.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="RefDataManager.h">
+      <Filter>Source Files\RefData</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionRestrictionDBSet.h">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClInclude>
+    <ClInclude Include="DamageMeter.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="MsgStreamBuffer.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="Game.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="FilterContentDBSet.h">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClInclude>
+    <ClInclude Include="MainProcess.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="KillCounter.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="Guild.h">
+      <Filter>Source Files\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="InDev.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="ShardDBSet.h">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClInclude>
+    <ClInclude Include="Region.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionAttackRestrictionsMgr.h">
+      <Filter>Source Files\InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="GStorage.h">
+      <Filter>Source Files\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="GItem.h">
+      <Filter>Source Files\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceItem.h">
+      <Filter>Source Files\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="STypeID.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceDataManager.h">
+      <Filter>Source Files\Customs</Filter>
+    </ClInclude>
+    <ClInclude Include="PcInstanceState.h">
+      <Filter>Source Files\Customs\InstanceStates</Filter>
+    </ClInclude>
+    <ClInclude Include="MiscCustoms.h">
+      <Filter>Source Files\Customs\New</Filter>
+    </ClInclude>
+    <ClInclude Include="LogCustoms.h">
+      <Filter>Source Files\Logging</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomScrollManager.h">
+      <Filter>Source Files\InDev\CustomScrolls</Filter>
+    </ClInclude>
+    <ClInclude Include="ParamCustoms.h">
+      <Filter>Source Files\InDev\ParamCustoms</Filter>
+    </ClInclude>
+    <ClInclude Include="NewNet.h">
+      <Filter>Source Files\InDev\NewNet</Filter>
+    </ClInclude>
+    <ClInclude Include="ShardNetManager.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="CustomTimedJobManager.h">
+      <Filter>Source Files\Customs\TimedJobs</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoCharActionManager.h">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClInclude>
+    <ClInclude Include="NpcCustoms.h">
+      <Filter>Source Files\Customs\NPC</Filter>
+    </ClInclude>
+    <ClInclude Include="MovementCustoms.h">
+      <Filter>Source Files\Customs\Movement</Filter>
+    </ClInclude>
+    <ClInclude Include="OverlapJobMgr.h">
+      <Filter>Source Files\Overlap</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoRegionActionManager.h">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClInclude>
+    <ClInclude Include="TrijobCustoms.h">
+      <Filter>Source Files\Customs\Trijob</Filter>
+    </ClInclude>
+    <ClInclude Include="GObjPC_COSManager.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="GObjMisc.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="Enchant.h">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClInclude>
+    <ClInclude Include="AutoPotManager.h">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Skill.h">
+      <Filter>Source Files\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="TJ_PenaltyKeeper.h">
+      <Filter>Source Files\TimedJob</Filter>
+    </ClInclude>
+    <ClInclude Include="PartyManager.h">
+      <Filter>Source Files\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="DBRecord.h">
+      <Filter>Source Files\Database\Jmx</Filter>
+    </ClInclude>
+    <ClInclude Include="Enchant_Reinforce.h">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClInclude>
+    <ClInclude Include="AlchemyMisc.h">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClInclude>
+    <ClInclude Include="GameAI.h">
+      <Filter>Source Files\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionRestrictionMgr.h">
+      <Filter>Source Files\Customs\Region</Filter>
+    </ClInclude>
+    <ClInclude Include="MobCustoms.h">
+      <Filter>Source Files\Customs\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="UniqueTarget.h">
+      <Filter>Source Files\Customs\Monster</Filter>
+    </ClInclude>
+    <ClInclude Include="SkillCustoms.h">
+      <Filter>Source Files\Customs\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="ItemCustoms.h">
+      <Filter>Source Files\Customs\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="RegionManagerBody.h">
+      <Filter>Source Files\Region</Filter>
+    </ClInclude>
+    <ClInclude Include="RTNavCellQuad.h">
+      <Filter>Source Files\Region</Filter>
+    </ClInclude>
+    <ClInclude Include="NetHelper.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="InventorySorter.h">
+      <Filter>Source Files\Customs\Item</Filter>
+    </ClInclude>
+    <ClInclude Include="RefObjItem.h">
+      <Filter>Source Files\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="MySkillMgr.h">
+      <Filter>Source Files\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="GameWorldManager.h">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="GameWorld.h">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="PaymentDeviceCustoms.h">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="GPackageItem.h">
+      <Filter>Source Files\Storage</Filter>
+    </ClInclude>
+    <ClInclude Include="GameWorldCustoms.h">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="GameWorldLayer.h">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="NetMsgBuilder.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="EventCustoms.h">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="Party.h">
+      <Filter>Source Files\Party</Filter>
+    </ClInclude>
+    <ClInclude Include="RefDataDef.h">
+      <Filter>Source Files\RefData</Filter>
+    </ClInclude>
+    <ClInclude Include="SkillManager.h">
+      <Filter>Source Files\Skill</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildManager.h">
+      <Filter>Source Files\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="TrainingCampManager.h">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClInclude>
+    <ClInclude Include="TrainingCamp.h">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClInclude>
+    <ClInclude Include="TrainingCampMember.h">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceTrainingCampMember.h">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceGuild.h">
+      <Filter>Source Files\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceGuildMember.h">
+      <Filter>Source Files\Guild</Filter>
+    </ClInclude>
+    <ClInclude Include="InstanceTrainingCamp.h">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClInclude>
+    <ClInclude Include="FleaMarket.h">
+      <Filter>Source Files\StallNet\FleaMarket</Filter>
+    </ClInclude>
+    <ClInclude Include="MobManager.h">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClInclude>
+    <ClInclude Include="AiMgr.h">
+      <Filter>Source Files\AI</Filter>
+    </ClInclude>
+    <ClInclude Include="InDevelopment.h">
+      <Filter>Source Files\21.05.2025 - Crazy</Filter>
+    </ClInclude>
+    <ClInclude Include="StallNetworkMgr.h">
+      <Filter>Source Files\StallNet</Filter>
+    </ClInclude>
+    <ClInclude Include="MyRegionMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="QuestMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="NinjaMgr.h">
+      <Filter>Source Files\Customers\Ninja</Filter>
+    </ClInclude>
+    <ClInclude Include="MyFlagWorldMgr.h">
+      <Filter>Source Files\EventWorld</Filter>
+    </ClInclude>
+    <ClInclude Include="MyThreadControl.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyJobMgr.h">
+      <Filter>Source Files\Job</Filter>
+    </ClInclude>
+    <ClInclude Include="MyDropMgr.h">
+      <Filter>Source Files\Drop</Filter>
+    </ClInclude>
+    <ClInclude Include="MyParamMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="MyPetMgr.h">
+      <Filter>Source Files</Filter>
+    </ClInclude>
+    <ClInclude Include="OldTrijobMgr.h">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClInclude>
+    <ClInclude Include="AsyncJobMgr.h">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClInclude>
+    <ClInclude Include="MobMgr.h">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClInclude>
+    <ClInclude Include="NetCmdMgr.h">
+      <Filter>Source Files\Network</Filter>
+    </ClInclude>
+    <ClInclude Include="RefObjBaseData.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="RefObjCommon.h">
+      <Filter>Source Files\Objects</Filter>
+    </ClInclude>
+    <ClInclude Include="ConsignmentCaravanMgr.h">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClInclude>
+    <ClInclude Include="GuildMember.h">
+      <Filter>Source Files\Guild</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="dllmain.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ObjMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Library.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="ConfigMgr.cpp">
+      <Filter>Source Files\Config</Filter>
+    </ClCompile>
+    <ClCompile Include="DbTriggerActions.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="StaticPatches.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="MiscDBSet.cpp">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClCompile>
+    <ClCompile Include="SettingsDBSet.cpp">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClCompile>
+    <ClCompile Include="DbMgr.cpp">
+      <Filter>Source Files\Database</Filter>
+    </ClCompile>
+    <ClCompile Include="DebugHelper.cpp">
+      <Filter>Source Files\DebugHelp</Filter>
+    </ClCompile>
+    <ClCompile Include="GObjChar.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="GObjPC.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="Param.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="RefDataManager.cpp">
+      <Filter>Source Files\RefData</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionRestrictionDBSet.cpp">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClCompile>
+    <ClCompile Include="DamageMeter.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="MsgStreamBuffer.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="Game.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="FilterContentDBSet.cpp">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClCompile>
+    <ClCompile Include="MainProcess.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="KillCounter.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="Guild.cpp">
+      <Filter>Source Files\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="InDev.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="ShardDBSet.cpp">
+      <Filter>Source Files\Database\DBSets</Filter>
+    </ClCompile>
+    <ClCompile Include="Region.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionAttackRestrictionsMgr.cpp">
+      <Filter>Source Files\InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="GStorage.cpp">
+      <Filter>Source Files\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="GItem.cpp">
+      <Filter>Source Files\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceItem.cpp">
+      <Filter>Source Files\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="STypeID.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceDataManager.cpp">
+      <Filter>Source Files\Customs</Filter>
+    </ClCompile>
+    <ClCompile Include="PcInstanceState.cpp">
+      <Filter>Source Files\Customs\InstanceStates</Filter>
+    </ClCompile>
+    <ClCompile Include="MiscCustoms.cpp">
+      <Filter>Source Files\Customs\New</Filter>
+    </ClCompile>
+    <ClCompile Include="LogCustoms.cpp">
+      <Filter>Source Files\Logging</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomScrollManager.cpp">
+      <Filter>Source Files\InDev\CustomScrolls</Filter>
+    </ClCompile>
+    <ClCompile Include="ParamCustoms.cpp">
+      <Filter>Source Files\InDev\ParamCustoms</Filter>
+    </ClCompile>
+    <ClCompile Include="NewNet.cpp">
+      <Filter>Source Files\InDev\NewNet</Filter>
+    </ClCompile>
+    <ClCompile Include="ShardNetManager.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="CustomTimedJobManager.cpp">
+      <Filter>Source Files\Customs\TimedJobs</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoCharActionManager.cpp">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClCompile>
+    <ClCompile Include="NpcCustoms.cpp">
+      <Filter>Source Files\Customs\NPC</Filter>
+    </ClCompile>
+    <ClCompile Include="MovementCustoms.cpp">
+      <Filter>Source Files\Customs\Movement</Filter>
+    </ClCompile>
+    <ClCompile Include="OverlapJobMgr.cpp">
+      <Filter>Source Files\Overlap</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoRegionActionManager.cpp">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClCompile>
+    <ClCompile Include="TrijobCustoms.cpp">
+      <Filter>Source Files\Customs\Trijob</Filter>
+    </ClCompile>
+    <ClCompile Include="GObjPC_COSManager.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="GObjMisc.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="Enchant.cpp">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClCompile>
+    <ClCompile Include="AutoPotManager.cpp">
+      <Filter>Source Files\Customs\AutoCharActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Skill.cpp">
+      <Filter>Source Files\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="TJ_PenaltyKeeper.cpp">
+      <Filter>Source Files\TimedJob</Filter>
+    </ClCompile>
+    <ClCompile Include="PartyManager.cpp">
+      <Filter>Source Files\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="DBRecord.cpp">
+      <Filter>Source Files\Database\Jmx</Filter>
+    </ClCompile>
+    <ClCompile Include="Enchant_Reinforce.cpp">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClCompile>
+    <ClCompile Include="AlchemyMisc.cpp">
+      <Filter>Source Files\Alchemy</Filter>
+    </ClCompile>
+    <ClCompile Include="GameAI.cpp">
+      <Filter>Source Files\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="IGObj.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionRestrictionMgr.cpp">
+      <Filter>Source Files\Customs\Region</Filter>
+    </ClCompile>
+    <ClCompile Include="MobCustoms.cpp">
+      <Filter>Source Files\Customs\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="UniqueTarget.cpp">
+      <Filter>Source Files\Customs\Monster</Filter>
+    </ClCompile>
+    <ClCompile Include="SkillCustoms.cpp">
+      <Filter>Source Files\Customs\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="ItemCustoms.cpp">
+      <Filter>Source Files\Customs\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="RegionManagerBody.cpp">
+      <Filter>Source Files\Region</Filter>
+    </ClCompile>
+    <ClCompile Include="RTNavCellQuad.cpp">
+      <Filter>Source Files\Region</Filter>
+    </ClCompile>
+    <ClCompile Include="NetHelper.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="InventorySorter.cpp">
+      <Filter>Source Files\Customs\Item</Filter>
+    </ClCompile>
+    <ClCompile Include="RefObjItem.cpp">
+      <Filter>Source Files\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="MySkillMgr.cpp">
+      <Filter>Source Files\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="GameWorldManager.cpp">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="GameWorld.cpp">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="PaymentDeviceCustoms.cpp">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="GPackageItem.cpp">
+      <Filter>Source Files\Storage</Filter>
+    </ClCompile>
+    <ClCompile Include="GameWorldCustoms.cpp">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="GameWorldLayer.cpp">
+      <Filter>Source Files\GameWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="NetMsgBuilder.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="EventCustoms.cpp">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="Party.cpp">
+      <Filter>Source Files\Party</Filter>
+    </ClCompile>
+    <ClCompile Include="RefDataRef.cpp">
+      <Filter>Source Files\RefData</Filter>
+    </ClCompile>
+    <ClCompile Include="SkillManager.cpp">
+      <Filter>Source Files\Skill</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildManager.cpp">
+      <Filter>Source Files\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="TrainingCampManager.cpp">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClCompile>
+    <ClCompile Include="TrainingCamp.cpp">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClCompile>
+    <ClCompile Include="TrainingCampMember.cpp">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceTrainingCampMember.cpp">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceGuild.cpp">
+      <Filter>Source Files\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceGuildMember.cpp">
+      <Filter>Source Files\Guild</Filter>
+    </ClCompile>
+    <ClCompile Include="InstanceTrainingCamp.cpp">
+      <Filter>Source Files\TrainingCamp</Filter>
+    </ClCompile>
+    <ClCompile Include="FleaMarket.cpp">
+      <Filter>Source Files\StallNet\FleaMarket</Filter>
+    </ClCompile>
+    <ClCompile Include="MobManager.cpp">
+      <Filter>Source Files\N_InDev</Filter>
+    </ClCompile>
+    <ClCompile Include="AiMgr.cpp">
+      <Filter>Source Files\AI</Filter>
+    </ClCompile>
+    <ClCompile Include="InDevelopment.cpp">
+      <Filter>Source Files\21.05.2025 - Crazy</Filter>
+    </ClCompile>
+    <ClCompile Include="StallNetworkMgr.cpp">
+      <Filter>Source Files\StallNet</Filter>
+    </ClCompile>
+    <ClCompile Include="MyRegionMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="QuestMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="NinjaMgr.cpp">
+      <Filter>Source Files\Customers\Ninja</Filter>
+    </ClCompile>
+    <ClCompile Include="MyFlagWorldMgr.cpp">
+      <Filter>Source Files\EventWorld</Filter>
+    </ClCompile>
+    <ClCompile Include="MyThreadControl.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyJobMgr.cpp">
+      <Filter>Source Files\Job</Filter>
+    </ClCompile>
+    <ClCompile Include="MyDropMgr.cpp">
+      <Filter>Source Files\Drop</Filter>
+    </ClCompile>
+    <ClCompile Include="MyParamMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="framework.cpp">
+      <Filter>Header Files</Filter>
+    </ClCompile>
+    <ClCompile Include="MyPetMgr.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="OldTrijobMgr.cpp">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClCompile>
+    <ClCompile Include="AsyncJobMgr.cpp">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClCompile>
+    <ClCompile Include="MobMgr.cpp">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClCompile>
+    <ClCompile Include="NetCmdMgr.cpp">
+      <Filter>Source Files\Network</Filter>
+    </ClCompile>
+    <ClCompile Include="RefObjBaseData.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="RefObjCommon.cpp">
+      <Filter>Source Files\Objects</Filter>
+    </ClCompile>
+    <ClCompile Include="ConsignmentCaravanMgr.cpp">
+      <Filter>Source Files\Oct2025</Filter>
+    </ClCompile>
+    <ClCompile Include="GuildMember.cpp">
+      <Filter>Source Files\Guild</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Redist\Phoenix\Academy.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Alchemy.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\BattleArena.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\DbTriggerActions.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Debug.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\FlagWorld.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\GameServer.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Guild.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Job.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Misc.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\Monster.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\NPC.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\PK.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+    <None Include="Redist\Phoenix\RegionRestriction.ini">
+      <Filter>Redistributable\Config</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="Research\BackupData.txt">
+      <Filter>Research</Filter>
+    </Text>
+    <Text Include="Research\NPC - Add available interactions.txt">
+      <Filter>Research</Filter>
+    </Text>
+    <Text Include="Research\Stuff related to skill engagement.txt">
+      <Filter>Research</Filter>
+    </Text>
+  </ItemGroup>
+</Project>
